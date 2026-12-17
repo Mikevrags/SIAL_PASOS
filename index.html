@@ -2,142 +2,97 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>SIAL • Pasos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>SIAL • Pasos XL</title>
 <style>
-*{box-sizing:border-box;font-family:system-ui,Arial}
-body{margin:0;background:#0a2a5e;color:#fff;padding:0 0 20px}
-header{text-align:center;padding:14px 0 8px}
-header b{font-size:26px;display:block}
-header span{font-size:16px;opacity:.8}
-.tabs{display:flex;gap:8px;padding:0 10px}
-.tabs button{flex:1;padding:16px 0;font-size:20px;font-weight:800;border:0;border-radius:12px;background:#0f3a7a;color:#fff}
+*{box-sizing:border-box;font-family:system-ui,Arial;margin:0}
+html{font-size:26px}
+body{background:#0a2a5e;color:#fff;padding:0 0 30px}
+header{text-align:center;padding:20px 0}
+header b{font-size:34px}
+header span{font-size:20px;opacity:.8}
+.tabs{display:flex;gap:10px;padding:0 12px}
+.tabs button{flex:1;padding:26px 0;font-size:28px;font-weight:900;border:0;border-radius:16px;background:#0f3a7a;color:#fff}
 .tabs button.active{background:#fff;color:#111}
-.card{background:#fff;color:#111;margin:12px 10px;border-radius:16px;padding:16px}
-details{border:2px solid #0a2a5e;border-radius:14px;margin-bottom:12px;overflow:hidden}
-summary{list-style:none;padding:18px 14px;font-size:22px;font-weight:800;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#eef3ff}
+.card{background:#fff;color:#111;margin:16px 12px;border-radius:20px;padding:18px}
+details{border:3px solid #0a2a5e;border-radius:18px;margin-bottom:18px;overflow:hidden}
+summary{list-style:none;padding:28px 18px;font-size:30px;font-weight:900;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#eef3ff;min-height:96px}
 summary::-webkit-details-marker{display:none}
-summary:after{content:'▼';font-size:18px}
-details[open ] summary:after{content:'▲'}
-.detail-body{padding:14px}
-label{font-size:19px;font-weight:700;display:block;margin:14px 0 6px}
-input,select{width:100%;padding:18px 14px;font-size:22px;border:2px solid #ccc;border-radius:12px}
-.row{display:flex;gap:10px}
-.row>div{flex:1}
-.chrono{text-align:center;font-size:64px;font-weight:900;letter-spacing:1px;margin:6px 0}
-.btns{display:flex;gap:10px}
-.btn{flex:1;padding:20px 0;font-size:22px;font-weight:900;border:0;border-radius:12px;cursor:pointer}
-.btn-light{background:#8ecbff;color:#111}
+summary:after{content:'▼';font-size:24px}
+.detail-body{padding:20px}
+label{font-size:26px;font-weight:800;display:block;margin:20px 0 10px}
+input,select{width:100%;padding:26px 16px;font-size:30px;border:3px solid #ccc;border-radius:14px;min-height:92px}
+.chrono{text-align:center;font-size:92px;font-weight:900;line-height:1.1;margin:10px 0}
+.btns{display:flex;gap:12px}
+.btn{flex:1;padding:30px 0;font-size:30px;font-weight:900;border:0;border-radius:16px;min-height:96px}
+.btn-light{background:#8ecbff}
 .btn-dark{background:#0a2a5e;color:#fff}
-.btn-blue{background:#0b5cff;color:#fff;width:100%;margin-top:12px}
-.btn-cyan{background:#3ec6ff;color:#111;width:100%;margin-top:12px}
-.results{display:flex;gap:8px;margin-top:14px}
-.results div{flex:1;background:#0a2a5e;color:#fff;border-radius:12px;padding:14px 4px;text-align:center}
-.results small{font-size:15px;display:block;opacity:.8}
-.results b{font-size:28px}
-.stats{display:flex;gap:10px;margin-top:12px}
-.stats div{flex:1;background:#0a2a5e;color:#fff;border-radius:12px;padding:16px;text-align:center;font-size:19px}
-.stats b{font-size:30px;display:block}
-.btn-green{background:#22b85c;color:#fff;width:100%;padding:20px 0;font-size:22px;font-weight:900;border:0;border-radius:12px;margin-top:14px}
-.footer{text-align:center;font-size:15px;opacity:.7;margin-top:10px}
-.pill{display:inline-block;background:#eef3ff;padding:6px 12px;border-radius:20px;font-size:18px;font-weight:700}
+.btn-blue{background:#0b5cff;color:#fff;width:100%;margin-top:18px;padding:32px 0;font-size:30px;font-weight:900;border:0;border-radius:16px;min-height:100px}
+.btn-cyan{background:#3ec6ff;width:100%;margin-top:18px;padding:32px 0;font-size:30px;font-weight:900;border:0;border-radius:16px;min-height:100px}
+.results{display:flex;gap:10px;margin-top:20px}
+.results div{flex:1;background:#0a2a5e;color:#fff;border-radius:16px;padding:22px 4px;text-align:center;min-height:130px}
+.results small{font-size:20px;display:block;opacity:.85}
+.results b{font-size:42px}
+.stats{display:flex;gap:12px;margin-top:16px}
+.stats div{flex:1;background:#0a2a5e;color:#fff;border-radius:16px;padding:24px;text-align:center;font-size:24px;min-height:130px}
+.stats b{font-size:44px;display:block}
+.btn-green{background:#22b85c;color:#fff;width:100%;padding:32px 0;font-size:30px;font-weight:900;border:0;border-radius:16px;margin-top:18px;min-height:100px}
+.pill{background:#fff;padding:6px 14px;border-radius:20px;font-size:24px}
+.titulo{font-size:30px;font-weight:900}
 </style>
 </head>
 <body>
 <header><b>SIAL • Pasos</b><span>Caminadora / Caminando • 50 pasos base</span></header>
-
-<div class="tabs">
-<button class="active">Calcular</button><button>Historial</button><button>Tabla</button>
-</div>
+<div class="tabs"><button class="active">Calcular</button><button>Historial</button><button>Tabla</button></div>
 
 <div class="card">
-<!-- USUARIO + MODO EN UNA SOLA BARRA DESPLEGABLE -->
-<details open>
-<summary>👤 Usuario: <span id="resumenUsuario">Yo • ⚡ Caminadora</span></summary>
+<!-- AHORA CERRADO POR DEFECTO, NO OPEN -->
+<details>
+<summary>👤 Usuario: <span>Yo • ⚡ Caminadora</span></summary>
 <div class="detail-body">
 <label>Usuario</label>
-<div class="row">
-<select id="usuario"><option>Yo</option><option>Otro</option></select>
-<button class="btn btn-dark" style="flex:.6" onclick="nuevoUsuario()">+ Nuevo</button>
-</div>
+<select><option>Yo</option></select>
 <label>Modo</label>
-<div class="row">
-<button class="btn btn-dark" id="btnCaminadora" onclick="setModo('Caminadora')">⚡ Caminadora</button>
-<button class="btn" id="btnCaminando" style="background:#eee" onclick="setModo('Caminando')">🚶 Caminando</button>
-</div>
+<div class="btns"><button class="btn btn-dark">⚡ Caminadora</button><button class="btn" style="background:#eee">🚶 Caminando</button></div>
 </div>
 </details>
 
-<!-- CRONOMETRO SIEMPRE VISIBLE Y GRANDE -->
-<label style="margin-top:0">Cronómetro 50 pasos</label>
-<div class="chrono" id="cron">00:00.0</div>
-<div class="btns">
-<button class="btn btn-light" onclick="toggleCron()">▶ INICIAR</button>
-<button class="btn btn-dark" onclick="resetCron()">↻ Reiniciar</button>
-</div>
+<label>Cronómetro 50 pasos</label>
+<div class="chrono">00:00.0</div>
+<div class="btns"><button class="btn btn-light">▶ INICIAR</button><button class="btn btn-dark">↻ Reiniciar</button></div>
 
-<!-- NOMBRE MEDICION OCULTO -->
 <details>
-<summary>✏️ Nombre medición <span class="pill" id="resumenNombre">Sin nombre</span></summary>
-<div class="detail-body">
-<input id="nombre" placeholder="Ej: Normal, Lento, Parque" oninput="document.getElementById('resumenNombre').textContent=this.value||'Sin nombre'">
-</div>
+<summary>✏️ Nombre medición <span class="pill">Sin nombre</span></summary>
+<div class="detail-body"><input placeholder="Ej: Normal, Lento"></div>
 </details>
 
-<button class="btn btn-blue" onclick="usarTiempo()">↓ USAR ESTE TIEMPO EN EL CÁLCULO</button>
+<button class="btn-blue">↓ USAR ESTE TIEMPO</button>
 
-<!-- VELOCIDAD OCULTA -->
 <details>
-<summary>🚀 Velocidad <span class="pill" id="resumenVel">No. 1 • 42 seg</span></summary>
+<summary>🚀 Velocidad <span class="pill">No. 1 • 42 seg</span></summary>
 <div class="detail-body">
-<label>Velocidad (No.)</label>
-<select id="vel" onchange="cambiarVel()">
-<option>No. 1 - No. 1 - Vel 1 - 42 seg</option>
-<option>No. 2 - Vel 2 - 35 seg</option>
-<option>No. 3 - Vel 3 - 30 seg</option>
-</select>
-<div class="row">
-<div><label>NP</label><input id="np" value="50"></div>
-<div><label>Seg 50 pasos</label><input id="seg" value="42"></div>
-<div><label>Tmpo Mov</label><input id="mov" value="30"></div>
-</div>
-<p style="font-size:16px;color:#666">(Tmpo Mov x 60 / Seg 50) x NP — TPxMin = Seg / NP</p>
+<label>Velocidad</label><select><option>No. 1 - 42 seg</option><option>No. 2 - 35 seg</option></select>
+<label>NP / Seg / Tiempo Mov</label><input value="50 / 42 / 30">
 </div>
 </details>
 
 <div class="results">
-<div><small>TPxMin</small><b id="tpx">0.84</b></div>
-<div><small>PxMin</small><b id="pxm">71.4</b></div>
-<div><small>PASOS</small><b id="pasos">2143</b></div>
+<div><small>TPxMin</small><b>0.84</b></div>
+<div><small>PxMin</small><b>71.4</b></div>
+<div><small>PASOS</small><b>2143</b></div>
 </div>
 
-<button class="btn btn-blue" onclick="calcular()">CALCULAR</button>
-<button class="btn btn-cyan" onclick="guardar()">✅ GUARDAR REGISTRO</button>
+<button class="btn-blue">CALCULAR</button>
+<button class="btn-cyan">✅ GUARDAR REGISTRO</button>
 </div>
 
 <div class="card">
-<b style="font-size:22px">Hoy • Yo</b>
-<div class="stats">
-<div>Pasos hoy<b id="hoyPasos">0</b></div>
-<div>Registros<b id="hoyReg">0</b></div>
+<b class="titulo">Hoy • Yo</b>
+<div class="stats"><div>Pasos hoy<b>0</b></div><div>Registros<b>0</b></div></div>
+<button class="btn-green">📥 EXPORTAR A EXCEL</button>
 </div>
-<button class="btn-green" onclick="exportar()">📥 EXPORTAR A EXCEL</button>
-</div>
-<div class="footer">SIAL • Sin internet • Guarda en tu celular</div>
-
-<script>
-let t=0, corriendo=false, iv=null, modo='Caminadora';
-function fmt(ms){let s=Math.floor(ms/1000), d=Math.floor((ms%1000)/100);return `00:${String(s).padStart(2,'0')}.${d}`}
-function toggleCron(){if(corriendo){clearInterval(iv);corriendo=false}else{let ini=Date.now()-t;iv=setInterval(()=>{t=Date.now()-ini;document.getElementById('cron').textContent=fmt(t)},100);corriendo=true}}
-function resetCron(){clearInterval(iv);corriendo=false;t=0;document.getElementById('cron').textContent='00:00.0'}
-function usarTiempo(){let seg=(t/1000).toFixed(0);document.getElementById('seg').value=seg;calcular()}
-function setModo(m){modo=m;document.getElementById('resumenUsuario').textContent=document.getElementById('usuario').value+' • '+(m==='Caminadora'?'⚡ Caminadora':'🚶 Caminando');document.getElementById('btnCaminadora').style.background=m==='Caminadora'?'#0a2a5e':'#eee';document.getElementById('btnCaminadora').style.color=m==='Caminadora'?'#fff':'#111';document.getElementById('btnCaminando').style.background=m==='Caminando'?'#0a2a5e':'#eee';document.getElementById('btnCaminando').style.color=m==='Caminando'?'#fff':'#111'}
-function cambiarVel(){document.getElementById('resumenVel').textContent=document.getElementById('vel').value.split('-')[0]+' • 42 seg'}
-function calcular(){let np=+document.getElementById('np').value||50, seg=+document.getElementById('seg').value||42, mov=+document.getElementById('mov').value||30;let tpx=seg/np, pxm=60/tpx, pasos=Math.round((mov*60/seg)*np);document.getElementById('tpx').textContent=tpx.toFixed(2);document.getElementById('pxm').textContent=pxm.toFixed(1);document.getElementById('pasos').textContent=pasos}
-function nuevoUsuario(){let n=prompt('Nombre nuevo usuario:');if(n){let s=document.getElementById('usuario');let o=document.createElement('option');o.text=n;s.add(o);s.value=n;setModo(modo)}}
-function guardar(){alert('Registro guardado: '+document.getElementById('pasos').textContent+' pasos')}
-function exportar(){alert('Exportando a Excel...')}
-calcular();
+</body>
+</html>
 </script>
 </body>
 </html>
