@@ -2,55 +2,62 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>SIAL • Pasos</title>
 <style>
+:root{color-scheme:light}
 *{box-sizing:border-box;font-family:system-ui,Arial;margin:0}
-body{background:#0a2a5e;color:#fff;padding:0 0 30px}
+body{background:#0a2a5e !important;color:#fff;padding:0 0 30px}
 /* AJUSTE PC / CELULAR */
 .wrap{width:100%;max-width:540px;margin:0 auto;padding:0 0 20px}
 @media(min-width:900px){
-  body{background:#061a3a}
-  .wrap{max-width:560px;background:#0a2a5e;border-radius:24px;margin:20px auto;padding:10px 6px 20px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  body{background:#061a3a !important}
+  .wrap{max-width:680px;background:#0a2a5e;border-radius:24px;margin:20px auto;padding:10px 6px 20px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
   .chrono{font-size:120px !important}
 }
+/* TITULO EN 2 RENGLONES SEPARADOS */
 header{text-align:center;padding:20px 6px}
-header b{font-size:56px}
-header span{font-size:36px;opacity:.85}
+header b{display:block;font-size:56px;line-height:1.1}
+header span{display:block;font-size:36px;opacity:.85;line-height:1.2;margin-top:6px}
 .tabs{display:flex;gap:10px;padding:0 12px}
-.tabs button{flex:1;padding:34px 4px;font-size:40px;font-weight:900;border:0;border-radius:16px;background:#0f3a7a;color:#fff;line-height:1.1;min-width:0}
-.tabs button.active{background:#fff;color:#111}
-.card{background:#fff;color:#111;margin:16px 12px;border-radius:20px;padding:18px;overflow:hidden}
-details{border:3px solid #0a2a5e;border-radius:18px;margin-bottom:18px;overflow:hidden}
-summary{list-style:none;padding:36px 16px;font-size:44px;font-weight:900;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#eef3ff;min-height:120px;gap:10px;flex-wrap:wrap}
+.tabs button{flex:1;padding:34px 4px;font-size:40px;font-weight:900;border:0;border-radius:16px;background:#0f3a7a !important;color:#fff !important;line-height:1.1;min-width:0}
+.tabs button.active{background:#fff !important;color:#111 !important}
+.card{background:#fff !important;color:#111 !important;margin:16px 12px;border-radius:20px;padding:18px;overflow:hidden}
+details{border:3px solid #0a2a5e;border-radius:18px;margin-bottom:18px;overflow:hidden;background:#fff}
+/* USUARIO EN 2 RENGLONES, YA NO EN UNA SOLA LINEA */
+summary{list-style:none;padding:28px 16px;background:#eef3ff;cursor:pointer;min-height:120px}
 summary::-webkit-details-marker{display:none}
-summary:after{content:'▼';font-size:32px;flex-shrink:0}
-details[open] summary:after{content:'▲'}
+.sum-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sum-titulo{font-size:44px;font-weight:900;line-height:1.1}
+.sum-valor{font-size:40px;font-weight:900;line-height:1.1;margin-top:8px}
+.sum-flecha{font-size:32px;flex-shrink:0}
+details[open ] .sum-flecha{transform:rotate(180deg)}
 .detail-body{padding:20px}
 label{font-size:40px;font-weight:800;display:block;margin:22px 0 10px;line-height:1.1}
 label.crono-label{font-size:39px}
-input,select{width:100%;padding:28px 16px;font-size:52px;border:3px solid #ccc;border-radius:14px;min-height:110px}
+input,select{width:100%;padding:28px 16px;font-size:52px;border:3px solid #ccc;border-radius:14px;min-height:110px;background:#fff;color:#111}
 .chrono{text-align:center;font-size:150px;font-weight:900;line-height:1.05;margin:10px 0;word-break:break-all;white-space:nowrap}
 .mini-tiempos{display:flex;gap:10px;margin:10px 0}
-.mini-tiempos div{flex:1;background:#eef3ff;border-radius:14px;padding:14px 8px;text-align:center}
-.mini-tiempos small{font-size:28px;display:block;font-weight:800}
-.mini-tiempos b{font-size:44px}
+.mini-tiempos div{flex:1;background:#eef3ff;border-radius:14px;padding:14px 8px;text-align:center;min-width:0}
+.mini-tiempos small{font-size:28px;display:block;font-weight:800;line-height:1.1}
+.mini-tiempos b{font-size:44px;line-height:1.1}
 .btns{display:flex;gap:12px}
 .btn{flex:1;padding:36px 4px;font-size:44px;font-weight:900;border:0;border-radius:16px;min-height:120px;line-height:1.1;min-width:0}
-.btn-light{background:#8ecbff;color:#111}
-.btn-dark{background:#0a2a5e;color:#fff}
-.btn-blue{background:#0b5cff;color:#fff;width:100%;margin-top:18px;padding:38px 4px;font-size:44px;font-weight:900;border:0;border-radius:16px;min-height:120px;line-height:1.1}
-.btn-cyan{background:#3ec6ff;color:#111;width:100%;margin-top:18px;padding:38px 4px;font-size:44px;font-weight:900;border:0;border-radius:16px;min-height:120px;line-height:1.1}
+.btn-light{background:#8ecbff !important;color:#111 !important}
+.btn-dark{background:#0a2a5e !important;color:#fff !important}
+.btn-blue{background:#0b5cff !important;color:#fff !important;width:100%;margin-top:18px;padding:38px 4px;font-size:44px;font-weight:900;border:0;border-radius:16px;min-height:120px;line-height:1.1}
+.btn-cyan{background:#3ec6ff !important;color:#111 !important;width:100%;margin-top:18px;padding:38px 4px;font-size:44px;font-weight:900;border:0;border-radius:16px;min-height:120px;line-height:1.1}
 .results{display:flex;gap:10px;margin-top:20px}
-.results div{flex:1;background:#0a2a5e;color:#fff;border-radius:16px;padding:22px 4px;text-align:center;min-height:170px;min-width:0}
+.results div{flex:1;background:#0a2a5e !important;color:#fff !important;border-radius:16px;padding:22px 4px;text-align:center;min-height:170px;min-width:0}
 .results small{font-size:30px;display:block;opacity:.9;line-height:1.1}
 .results b{font-size:64px;line-height:1.1;word-break:break-all}
 .stats{display:flex;gap:12px;margin-top:16px}
-.stats div{flex:1;background:#0a2a5e;color:#fff;border-radius:16px;padding:24px 4px;text-align:center;min-height:170px;min-width:0}
+.stats div{flex:1;background:#0a2a5e !important;color:#fff !important;border-radius:16px;padding:24px 4px;text-align:center;min-height:170px;min-width:0}
 .stats span.etq{font-size:36px;display:block;line-height:1.1}
 .stats b{font-size:72px;display:block;line-height:1.1}
-.btn-green{background:#22b85c;color:#fff;width:100%;padding:38px 4px;font-size:44px;font-weight:900;border:0;border-radius:16px;margin-top:18px;min-height:120px;line-height:1.1}
-.pill{background:#fff;padding:8px 14px;border-radius:20px;font-size:36px;line-height:1.1}
+.btn-green{background:#22b85c !important;color:#fff !important;width:100%;padding:38px 4px;font-size:44px;font-weight:900;border:0;border-radius:16px;margin-top:18px;min-height:120px;line-height:1.1}
+.pill{background:#fff;padding:8px 14px;border-radius:20px;font-size:36px;line-height:1.1;display:inline-block}
 .titulo{font-size:44px;font-weight:900}
 .footer{text-align:center;font-size:28px;opacity:.8;margin-top:16px;padding:0 12px;line-height:1.2}
 </style>
@@ -68,7 +75,10 @@ input,select{width:100%;padding:28px 16px;font-size:52px;border:3px solid #ccc;b
 <div id="tab-calcular">
 <div class="card">
 <details>
-<summary>👤 Usuario: <span id="resumenUsuario">Yo • 🚶 Caminando</span></summary>
+<summary>
+<div class="sum-top"><span class="sum-titulo">👤 Usuario:</span><span class="sum-flecha">▼</span></div>
+<div class="sum-valor" id="resumenUsuario">Yo • 🚶 Caminando</div>
+</summary>
 <div class="detail-body">
 <label>Usuario</label>
 <div class="btns">
@@ -95,7 +105,10 @@ input,select{width:100%;padding:28px 16px;font-size:52px;border:3px solid #ccc;b
 </div>
 
 <details>
-<summary>✏️ Nombre medición <span class="pill" id="resumenNombre">Sin nombre</span></summary>
+<summary>
+<div class="sum-top"><span class="sum-titulo">✏️ Nombre medición</span><span class="sum-flecha">▼</span></div>
+<div class="sum-valor"><span class="pill" id="resumenNombre">Sin nombre</span></div>
+</summary>
 <div class="detail-body">
 <label>Nombre medición</label>
 <input id="nombre" placeholder="Ej: Normal, Lento" oninput="document.getElementById('resumenNombre').textContent=this.value||'Sin nombre'">
@@ -105,7 +118,10 @@ input,select{width:100%;padding:28px 16px;font-size:52px;border:3px solid #ccc;b
 <button class="btn-blue" onclick="usarTiempo()">↓ USAR ESTE TIEMPO EN EL CÁLCULO</button>
 
 <details>
-<summary>🚀 Velocidad <span class="pill" id="resumenVel">Caminando • Manual</span></summary>
+<summary>
+<div class="sum-top"><span class="sum-titulo">🚀 Velocidad</span><span class="sum-flecha">▼</span></div>
+<div class="sum-valor"><span class="pill" id="resumenVel">Caminando • Manual</span></div>
+</summary>
 <div class="detail-body">
 <label>Velocidad (No.)</label>
 <select id="vel" onchange="cambiarVel()">
@@ -155,35 +171,30 @@ input,select{width:100%;padding:28px 16px;font-size:52px;border:3px solid #ccc;b
 <script>
 let t=0, corriendo=false, iv=null, modo='Caminando';
 let primerTiempoSeg=null, registros=[];
-
 function fmt(ms){let s=Math.floor(ms/1000), d=Math.floor((ms%1000)/100);return '00:'+String(s).padStart(2,'0')+'.'+d}
 function fmtSeg(seg){let s=Math.floor(seg);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
-
 function toggleCron(){
   let btn=document.getElementById('btnCron');
   if(corriendo){
     clearInterval(iv); corriendo=false; btn.textContent='▶ INICIAR';
-    // 2. Al dar PAUSA, ese es el tiempo de 50 pasos
     if(primerTiempoSeg===null){
-      primerTiempoSeg = t/1000;
-      document.getElementById('txt50').textContent = primerTiempoSeg.toFixed(1)+'s';
-      // 3. Primer tiempo se usa para los cálculos de ritmo, no se sobreescribe
-      document.getElementById('seg').value = primerTiempoSeg.toFixed(1);
+      primerTiempoSeg=t/1000;
+      document.getElementById('txt50').textContent=primerTiempoSeg.toFixed(1)+'s';
+      document.getElementById('seg').value=primerTiempoSeg.toFixed(1);
       calcular();
     }
   } else {
     let ini=Date.now()-t;
-    iv=setInterval(()=>{ t=Date.now()-ini; document.getElementById('cron').textContent=fmt(t); document.getElementById('txtTotal').textContent=fmtSeg(t/1000); },100);
+    iv=setInterval(()=>{t=Date.now()-ini;document.getElementById('cron').textContent=fmt(t);document.getElementById('txtTotal').textContent=fmtSeg(t/1000);},100);
     corriendo=true; btn.textContent='⏸ PAUSA';
   }
 }
 function resetCron(){clearInterval(iv);corriendo=false;t=0;primerTiempoSeg=null;document.getElementById('cron').textContent='00:00.0';document.getElementById('txt50').textContent='--';document.getElementById('txtTotal').textContent='00:00';document.getElementById('btnCron').textContent='▶ INICIAR';document.getElementById('seg').value='';}
 function usarTiempo(){
-  // 4. Hasta aquí se pasa el tiempo TOTAL para la cuenta de pasos
   if(t<=0){alert('Primero inicia el cronómetro');return}
   if(primerTiempoSeg===null){primerTiempoSeg=t/1000;document.getElementById('txt50').textContent=primerTiempoSeg.toFixed(1)+'s';document.getElementById('seg').value=primerTiempoSeg.toFixed(1);}
-  let totalMin = t/1000/60;
-  document.getElementById('mov').value = totalMin.toFixed(1);
+  let totalMin=t/1000/60;
+  document.getElementById('mov').value=totalMin.toFixed(1);
   calcular();
   alert('Listo: Ritmo con primer tiempo ('+primerTiempoSeg.toFixed(1)+'s) y pasos con tiempo total ('+totalMin.toFixed(1)+' min)');
 }
@@ -228,6 +239,9 @@ function mostrarTab(id,btn){
   btn.classList.add('active');
 }
 setModo('Caminando');
+</script>
+</body>
+</html>
 </script>
 </body>
 </html>
